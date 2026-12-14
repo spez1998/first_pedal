@@ -1,2 +1,1 @@
-def main() -> None:
-    print("Hello from fft-top-components!")
+"""Reduce WAV files to their strongest FFT components per window."""

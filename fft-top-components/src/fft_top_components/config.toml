@@ -1,0 +1,27 @@
+# Default configuration for fft-top-components.
+#
+# Copy this file anywhere, edit it, and pass it with:  top-fft input.wav --config my.toml
+
+[config.general]
+# Whether the DC (0 Hz) bin may be picked as one of the top components.
+enable_dc = false
+# FFT window length in samples. Bin width = sample_rate / window_size.
+window_size = 4096
+# Overlap between consecutive windows as a fraction: 0 <= overlap < 1.
+overlap = 0.75
+# Window function: Hann, Hamming, Blackman or Rect (case-insensitive).
+window_fcn = "hann"
+
+# Each window's eight strongest FFT bins are ranked by magnitude:
+# "first" is the strongest, "second" the next strongest, and so on.
+# Each value (0 to 1) scales that component's magnitude in the output:
+# 0 = leave it out entirely, 1 = keep its full magnitude.
+[config.envelope]
+first = 1
+second = 1
+third = 0
+fourth = 0
+fifth = 0
+sixth = 0
+seventh = 0
+eighth = 0
